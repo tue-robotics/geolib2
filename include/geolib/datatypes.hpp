@@ -1,7 +1,7 @@
-#ifndef GEOLIB_DATATYPES_H_
-#define GEOLIB_DATATYPES_H_
+#ifndef GEOLIB_DATATYPES_HPP_
+#define GEOLIB_DATATYPES_HPP_
 
-#include "geolib/math_types.h"
+#include "geolib/math_types.hpp"
 
 #include <memory>
 

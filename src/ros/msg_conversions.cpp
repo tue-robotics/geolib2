@@ -1,7 +1,7 @@
-#include "geolib/ros/msg_conversions.h"
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
-#include "geolib/sensors/DepthCamera.h"
+#include "geolib/ros/msg_conversions.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/sensors/DepthCamera.hpp"
 #include <geometry_msgs/msg/point.hpp> // NOLINT(misc-include-cleaner)
 #include <sensor_msgs/msg/camera_info.hpp> // NOLINT(misc-include-cleaner)
 #include <shape_msgs/msg/mesh.hpp> // NOLINT(misc-include-cleaner)

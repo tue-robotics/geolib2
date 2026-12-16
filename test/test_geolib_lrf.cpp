@@ -1,6 +1,6 @@
 // GeoLib
-#include "geolib/Box.h"
-#include "geolib/sensors/LaserRangeFinder.h"
+#include "geolib/Box.hpp"
+#include "geolib/sensors/LaserRangeFinder.hpp"
 
 // OpenCV
 #include <opencv2/highgui/highgui.hpp>

@@ -51,7 +51,7 @@ find_package(console_bridge REQUIRED)
 find_package(OpenCV REQUIRED)
 
 # to show header files in Qt Creator
-file(GLOB_RECURSE HEADER_FILES include/*.h)
+file(GLOB_RECURSE HEADER_FILES include/*.hpp)
 
 ## Declare a cpp library
 add_library(geolib SHARED

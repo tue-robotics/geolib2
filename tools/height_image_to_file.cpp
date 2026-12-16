@@ -1,9 +1,9 @@
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
-#include "geolib/Shape.h"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/Shape.hpp"
 #include <cstdlib>
-#include <geolib/HeightMap.h>
-#include <geolib/io/export.h>
+#include <geolib/HeightMap.hpp>
+#include <geolib/io/export.hpp>
 
 #include <iostream>
 #include <opencv2/core/mat.hpp>

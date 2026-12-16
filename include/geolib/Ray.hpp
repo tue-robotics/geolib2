@@ -1,7 +1,7 @@
-#ifndef GEOLIB_RAY_H_
-#define GEOLIB_RAY_H_
+#ifndef GEOLIB_RAY_HPP_
+#define GEOLIB_RAY_HPP_
 
-#include "datatypes.h"
+#include "datatypes.hpp"
 
 #include <array>
 

@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-#include <geolib/Box.h>
-#include <geolib/datatypes.h>
+#include <geolib/Box.hpp>
+#include <geolib/datatypes.hpp>
 
 class BoxTest : public testing::Test
 {

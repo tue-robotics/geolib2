@@ -1,7 +1,7 @@
-#ifndef GEOLIB_ROS_TF2_CONVERSIONS_H_
-#define GEOLIB_ROS_TF2_CONVERSIONS_H_
+#ifndef GEOLIB_ROS_TF2_CONVERSIONS_HPP_
+#define GEOLIB_ROS_TF2_CONVERSIONS_HPP_
 
-#include "geolib/datatypes.h"
+#include "geolib/datatypes.hpp"
 
 #if __has_include(<tf2/LinearMath/Matrix3x3.hpp>)
 #include <tf2/LinearMath/Matrix3x3.hpp>

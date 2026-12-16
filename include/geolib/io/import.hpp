@@ -1,7 +1,7 @@
-#ifndef GEOLIB_IO_IMPORT_H_
-#define GEOLIB_IO_IMPORT_H_
+#ifndef GEOLIB_IO_IMPORT_HPP_
+#define GEOLIB_IO_IMPORT_HPP_
 
-#include "geolib/datatypes.h"
+#include "geolib/datatypes.hpp"
 
 namespace geo
 {

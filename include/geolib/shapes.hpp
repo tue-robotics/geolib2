@@ -1,7 +1,7 @@
-#ifndef GEOLIB_SHAPES_H_
-#define GEOLIB_SHAPES_H_
+#ifndef GEOLIB_SHAPES_HPP_
+#define GEOLIB_SHAPES_HPP_
 
-#include "geolib/datatypes.h"
+#include "geolib/datatypes.hpp"
 
 #include <vector>
 

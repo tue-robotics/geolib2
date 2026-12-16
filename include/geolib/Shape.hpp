@@ -1,10 +1,10 @@
-#ifndef GEOLIB_SHAPE_H_
-#define GEOLIB_SHAPE_H_
+#ifndef GEOLIB_SHAPE_HPP_
+#define GEOLIB_SHAPE_HPP_
 
-#include "datatypes.h"
-#include "Mesh.h"
-#include "Ray.h"
-#include "Triangle.h"
+#include "datatypes.hpp"
+#include "Mesh.hpp"
+#include "Ray.hpp"
+#include "Triangle.hpp"
 
 namespace geo
 {

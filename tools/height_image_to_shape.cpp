@@ -2,12 +2,12 @@
  * Created by Sjoerd van den Dries (2014)
  */
 
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
-#include "geolib/Shape.h"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/Shape.hpp"
 #include <cstdlib>
-#include <geolib/HeightMap.h>
-#include <geolib/serialization.h>
+#include <geolib/HeightMap.hpp>
+#include <geolib/serialization.hpp>
 
 #include <iostream>
 #include <opencv2/core/mat.hpp>

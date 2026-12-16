@@ -1,7 +1,7 @@
-#ifndef GEOLIB_IO_EXPORT_H_
-#define GEOLIB_IO_EXPORT_H_
+#ifndef GEOLIB_IO_EXPORT_HPP_
+#define GEOLIB_IO_EXPORT_HPP_
 
-#include "geolib/datatypes.h"
+#include "geolib/datatypes.hpp"
 
 #include <string>
 

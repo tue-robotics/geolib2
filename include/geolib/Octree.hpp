@@ -1,9 +1,9 @@
-#ifndef GEOLIB_OCTREE_H_
-#define GEOLIB_OCTREE_H_
+#ifndef GEOLIB_OCTREE_HPP_
+#define GEOLIB_OCTREE_HPP_
 
-#include "datatypes.h"
-#include "OctreeNode.h"
-#include "Shape.h"
+#include "datatypes.hpp"
+#include "OctreeNode.hpp"
+#include "Shape.hpp"
 
 #include <vector>
 

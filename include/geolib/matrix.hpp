@@ -1,5 +1,5 @@
-#ifndef GEOLIB_MATRIX_H_
-#define GEOLIB_MATRIX_H_
+#ifndef GEOLIB_MATRIX_HPP_
+#define GEOLIB_MATRIX_HPP_
 
 #include <cmath>
 #include <cstring>

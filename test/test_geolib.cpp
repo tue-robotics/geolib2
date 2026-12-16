@@ -1,14 +1,14 @@
-#include <geolib/Box.h>
-#include <geolib/HeightMap.h>
-#include <geolib/Octree.h>
+#include <geolib/Box.hpp>
+#include <geolib/HeightMap.hpp>
+#include <geolib/Octree.hpp>
 
-#include <geolib/io/import.h>
-#include <geolib/serialization.h>
+#include <geolib/io/import.hpp>
+#include <geolib/serialization.hpp>
 
-#include <geolib/sensors/DepthCamera.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <geolib/sensors/DepthCamera.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 
-#include <profiling/Timer.h>
+#include <profiling/Timer.hpp>
 
 #include <opencv2/highgui/highgui.hpp>
 

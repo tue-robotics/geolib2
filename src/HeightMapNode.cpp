@@ -1,8 +1,8 @@
 #include <utility>
 
-#include "geolib/Box.h"
-#include "geolib/HeightMapNode.h"
-#include "geolib/Ray.h"
+#include "geolib/Box.hpp"
+#include "geolib/HeightMapNode.hpp"
+#include "geolib/Ray.hpp"
 
 namespace geo
 {

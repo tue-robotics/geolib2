@@ -1,9 +1,9 @@
-#include "geolib/Shape.h"
-#include "geolib/Box.h"
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
-#include "geolib/Ray.h"
-#include "geolib/Triangle.h"
+#include "geolib/Shape.hpp"
+#include "geolib/Box.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/Ray.hpp"
+#include "geolib/Triangle.hpp"
 
 #include <algorithm>
 

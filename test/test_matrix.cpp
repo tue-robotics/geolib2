@@ -1,5 +1,5 @@
-#include <geolib/math_types.h>
-#include <geolib/ros/tf2_conversions.h>
+#include <geolib/math_types.hpp>
+#include <geolib/ros/tf2_conversions.hpp>
 #include <iostream>
 
 #if __has_include(<tf2/LinearMath/Matrix3x3.hpp>)

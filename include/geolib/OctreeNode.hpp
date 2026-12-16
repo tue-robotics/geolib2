@@ -1,7 +1,7 @@
-#ifndef GEOLIB_OCTREENODE_H_
-#define GEOLIB_OCTREENODE_H_
+#ifndef GEOLIB_OCTREENODE_HPP_
+#define GEOLIB_OCTREENODE_HPP_
 
-#include "datatypes.h"
+#include "datatypes.hpp"
 
 #include <vector>
 

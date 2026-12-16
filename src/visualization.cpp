@@ -1,8 +1,8 @@
-#include "geolib/visualization.h"
-#include "geolib/datatypes.h"
+#include "geolib/visualization.hpp"
+#include "geolib/datatypes.hpp"
 
-#include <geolib/sensors/DepthCamera.h>
-#include <geolib/Shape.h> // IWYU pragma: keep (needed for the complete type behind ShapeConstPtr)
+#include <geolib/sensors/DepthCamera.hpp>
+#include <geolib/Shape.hpp> // IWYU pragma: keep (needed for the complete type behind ShapeConstPtr)
 
 #include <opencv2/core/hal/interface.h>
 #include <opencv2/core/mat.hpp>
