@@ -1,7 +1,7 @@
-#include "geolib/serialization.h"
+#include "geolib/serialization.hpp"
 
-#include "geolib/datatypes.h"
-#include "geolib/Shape.h"
+#include "geolib/datatypes.hpp"
+#include "geolib/Shape.hpp"
 
 #include <algorithm>
 #include <fstream>

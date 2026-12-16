@@ -1,7 +1,7 @@
-#ifndef GEOLIB_TRIANGLE_H_
-#define GEOLIB_TRIANGLE_H_
+#ifndef GEOLIB_TRIANGLE_HPP_
+#define GEOLIB_TRIANGLE_HPP_
 
-#include "datatypes.h"
+#include "datatypes.hpp"
 
 #include <array>
 

@@ -1,5 +1,5 @@
-#include "geolib/Ray.h"
-#include "geolib/datatypes.h"
+#include "geolib/Ray.hpp"
+#include "geolib/datatypes.hpp"
 #include <cstdlib>
 
 namespace geo

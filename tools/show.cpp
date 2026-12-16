@@ -1,8 +1,8 @@
-#include "geolib/datatypes.h"
-#include <geolib/io/import.h>
-#include <geolib/sensors/DepthCamera.h>
-#include <geolib/serialization.h>
-#include <geolib/Shape.h>
+#include "geolib/datatypes.hpp"
+#include <geolib/io/import.hpp>
+#include <geolib/sensors/DepthCamera.hpp>
+#include <geolib/serialization.hpp>
+#include <geolib/Shape.hpp>
 
 #include <iostream>
 #include <opencv2/core/hal/interface.h>

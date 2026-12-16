@@ -1,7 +1,7 @@
-#ifndef GEOLIB_LASERRANGEFINDER_H_
-#define GEOLIB_LASERRANGEFINDER_H_
+#ifndef GEOLIB_LASERRANGEFINDER_HPP_
+#define GEOLIB_LASERRANGEFINDER_HPP_
 
-#include "geolib/Ray.h"
+#include "geolib/Ray.hpp"
 
 #include <climits>
 #include <vector>

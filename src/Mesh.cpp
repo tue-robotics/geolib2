@@ -1,7 +1,7 @@
-#include "geolib/Mesh.h"
-#include "geolib/datatypes.h"
-#include "geolib/math_types.h"
-#include "geolib/Triangle.h"
+#include "geolib/Mesh.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/math_types.hpp"
+#include "geolib/Triangle.hpp"
 
 #include <algorithm>
 #include <cmath>

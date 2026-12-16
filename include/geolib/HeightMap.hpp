@@ -1,9 +1,9 @@
-#ifndef GEOLIB_HEIGHT_MAP_H_
-#define GEOLIB_HEIGHT_MAP_H_
+#ifndef GEOLIB_HEIGHT_MAP_HPP_
+#define GEOLIB_HEIGHT_MAP_HPP_
 
-#include "Box.h"
-#include "HeightMapNode.h"
-#include "Shape.h"
+#include "Box.hpp"
+#include "HeightMapNode.hpp"
+#include "Shape.hpp"
 
 #include <vector>
 

@@ -2,11 +2,11 @@
 
 #include <cmath>
 
-#include "geolib/Box.h"
-#include "geolib/Octree.h"
-#include "geolib/OctreeNode.h"
-#include "geolib/Ray.h"
-#include "geolib/Shape.h"
+#include "geolib/Box.hpp"
+#include "geolib/Octree.hpp"
+#include "geolib/OctreeNode.hpp"
+#include "geolib/Ray.hpp"
+#include "geolib/Shape.hpp"
 #include <vector>
 
 namespace geo

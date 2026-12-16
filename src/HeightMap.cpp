@@ -1,7 +1,7 @@
-#include "geolib/HeightMap.h"
-#include "geolib/datatypes.h"
-#include "geolib/HeightMapNode.h"
-#include "geolib/Ray.h"
+#include "geolib/HeightMap.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/HeightMapNode.hpp"
+#include "geolib/Ray.hpp"
 
 #include <algorithm>
 #include <cassert>

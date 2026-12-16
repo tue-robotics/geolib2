@@ -1,8 +1,8 @@
-#include "geolib/sensors/DepthCamera.h"
-#include "geolib/datatypes.h"
-#include "geolib/math_types.h"
-#include "geolib/Mesh.h"
-#include "geolib/Shape.h"
+#include "geolib/sensors/DepthCamera.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/math_types.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/Shape.hpp"
 
 #include <algorithm>
 #include <array>

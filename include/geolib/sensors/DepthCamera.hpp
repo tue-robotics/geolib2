@@ -1,10 +1,10 @@
-#ifndef GEOLIB_DEPTHCAMERA_H_
-#define GEOLIB_DEPTHCAMERA_H_
+#ifndef GEOLIB_DEPTHCAMERA_HPP_
+#define GEOLIB_DEPTHCAMERA_HPP_
 
 #include <opencv2/core/core.hpp>
 
-#include "geolib/math_types.h"
-#include "geolib/Ray.h"
+#include "geolib/math_types.hpp"
+#include "geolib/Ray.hpp"
 
 #if __has_include(<image_geometry/pinhole_camera_model.hpp>)
 #include <image_geometry/pinhole_camera_model.hpp>

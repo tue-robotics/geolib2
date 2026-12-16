@@ -1,8 +1,8 @@
-#ifndef GEOLIB_COMPOSITE_SHAPE_H_
-#define GEOLIB_COMPOSITE_SHAPE_H_
+#ifndef GEOLIB_COMPOSITE_SHAPE_HPP_
+#define GEOLIB_COMPOSITE_SHAPE_HPP_
 
-#include "geolib/Box.h"
-#include "Shape.h"
+#include "geolib/Box.hpp"
+#include "Shape.hpp"
 
 #include <vector>
 

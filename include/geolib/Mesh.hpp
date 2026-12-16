@@ -1,7 +1,7 @@
-#ifndef GEOLIB_MESH_H_
-#define GEOLIB_MESH_H_
+#ifndef GEOLIB_MESH_HPP_
+#define GEOLIB_MESH_HPP_
 
-#include "Triangle.h"
+#include "Triangle.hpp"
 
 #include <vector>
 

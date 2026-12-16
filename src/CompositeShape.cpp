@@ -1,8 +1,8 @@
-#include "geolib/CompositeShape.h"
-#include "geolib/datatypes.h"
-#include "geolib/Ray.h"
-#include "geolib/Shape.h"
-#include "geolib/Triangle.h"
+#include "geolib/CompositeShape.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/Ray.hpp"
+#include "geolib/Shape.hpp"
+#include "geolib/Triangle.hpp"
 
 #include <algorithm>
 #include <cmath>

@@ -1,7 +1,7 @@
-#ifndef GEOLIB_SERIALIZATION_H_
-#define GEOLIB_SERIALIZATION_H_
+#ifndef GEOLIB_SERIALIZATION_HPP_
+#define GEOLIB_SERIALIZATION_HPP_
 
-#include "datatypes.h"
+#include "datatypes.hpp"
 
 #include <iostream>
 

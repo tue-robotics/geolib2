@@ -1,8 +1,8 @@
-#include "geolib/shapes.h"
+#include "geolib/shapes.hpp"
 
-#include "geolib/math_types.h"
-#include "geolib/Mesh.h"
-#include "geolib/Shape.h"
+#include "geolib/math_types.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/Shape.hpp"
 
 #include <cmath>
 #include <vector>

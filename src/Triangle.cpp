@@ -1,5 +1,5 @@
-#include "geolib/Triangle.h"
-#include "geolib/datatypes.h"
+#include "geolib/Triangle.hpp"
+#include "geolib/datatypes.hpp"
 #include <ostream>
 
 namespace geo

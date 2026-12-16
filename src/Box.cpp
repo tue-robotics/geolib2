@@ -1,7 +1,7 @@
-#include "geolib/Box.h"
-#include "geolib/datatypes.h"
-#include "geolib/math_types.h"
-#include "geolib/Ray.h"
+#include "geolib/Box.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/math_types.hpp"
+#include "geolib/Ray.hpp"
 
 #include <algorithm>
 #include <array>

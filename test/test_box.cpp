@@ -1,9 +1,9 @@
 #include <gtest/gtest.h>
 
-#include <geolib/Box.h>
-#include <geolib/datatypes.h>
+#include <geolib/Box.hpp>
+#include <geolib/datatypes.hpp>
 
-#include "box_test.h"
+#include "box_test.hpp"
 
 TEST_F(BoxTest, Contains)
 {

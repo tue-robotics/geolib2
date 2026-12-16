@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 
-#include <geolib/math_types.h>
+#include <geolib/math_types.hpp>
 
 // These are characterization tests for a behaviour-preserving refactor:
 // they pin the public access surface (named members, operator[], operator())

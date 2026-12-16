@@ -1,7 +1,7 @@
-#include "geolib/io/import.h"
-#include "geolib/datatypes.h"
-#include "geolib/math_types.h"
-#include "geolib/Mesh.h"
+#include "geolib/io/import.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/math_types.hpp"
+#include "geolib/Mesh.hpp"
 #include <assimp/matrix4x4.h>
 #include <assimp/mesh.h>
 #include <assimp/vector3.h>
@@ -18,7 +18,7 @@
 
 #include <console_bridge/console.h>
 
-#include <geolib/Shape.h>
+#include <geolib/Shape.hpp>
 
 #include <map>
 #include <set>

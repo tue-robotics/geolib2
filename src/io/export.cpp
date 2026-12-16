@@ -1,6 +1,6 @@
-#include "geolib/io/export.h"
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
+#include "geolib/io/export.hpp"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
 #include <assimp/material.h>
 #include <assimp/types.h>
 #include <assimp/vector3.h>
@@ -21,7 +21,7 @@
 
 #include <console_bridge/console.h>
 
-#include <geolib/Shape.h>
+#include <geolib/Shape.hpp>
 
 #include <algorithm>
 #include <sstream>

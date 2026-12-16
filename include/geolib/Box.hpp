@@ -1,7 +1,7 @@
-#ifndef GEOLIB_BOX_H_
-#define GEOLIB_BOX_H_
+#ifndef GEOLIB_BOX_HPP_
+#define GEOLIB_BOX_HPP_
 
-#include "Shape.h"
+#include "Shape.hpp"
 
 namespace geo
 {

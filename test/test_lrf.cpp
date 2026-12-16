@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 
-#include <geolib/datatypes.h>
-#include <geolib/sensors/LaserRangeFinder.h>
+#include <geolib/datatypes.hpp>
+#include <geolib/sensors/LaserRangeFinder.hpp>
 
 #include <cmath>
 

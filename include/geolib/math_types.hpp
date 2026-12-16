@@ -1,5 +1,5 @@
-#ifndef GEOLIB_MATH_TYPES_H_
-#define GEOLIB_MATH_TYPES_H_
+#ifndef GEOLIB_MATH_TYPES_HPP_
+#define GEOLIB_MATH_TYPES_HPP_
 
 #include <cmath>
 #include <iostream>

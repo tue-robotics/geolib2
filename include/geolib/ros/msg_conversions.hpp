@@ -1,9 +1,9 @@
-#ifndef GEOLIB_ROS_MSG_CONVERSIONS_H_
-#define GEOLIB_ROS_MSG_CONVERSIONS_H_
+#ifndef GEOLIB_ROS_MSG_CONVERSIONS_HPP_
+#define GEOLIB_ROS_MSG_CONVERSIONS_HPP_
 
-#include "geolib/datatypes.h"
-#include "geolib/Mesh.h"
-#include "geolib/sensors/DepthCamera.h"
+#include "geolib/datatypes.hpp"
+#include "geolib/Mesh.hpp"
+#include "geolib/sensors/DepthCamera.hpp"
 #include <geometry_msgs/msg/point.hpp>
 #include <geometry_msgs/msg/point32.hpp>
 #include <geometry_msgs/msg/pose.hpp>

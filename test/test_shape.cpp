@@ -1,8 +1,8 @@
 #include <gtest/gtest.h>
 
-#include <geolib/Shape.h>
+#include <geolib/Shape.hpp>
 
-#include "box_test.h"
+#include "box_test.hpp"
 
 class ShapeTest : public BoxTest
 {

@@ -1,8 +1,8 @@
-#ifndef GEOLIB_HEIGHT_MAP_NODE_H_
-#define GEOLIB_HEIGHT_MAP_NODE_H_
+#ifndef GEOLIB_HEIGHT_MAP_NODE_HPP_
+#define GEOLIB_HEIGHT_MAP_NODE_HPP_
 
-#include "Box.h"
-#include "Ray.h"
+#include "Box.hpp"
+#include "Ray.hpp"
 
 namespace geo
 {
